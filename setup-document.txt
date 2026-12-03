@@ -1,0 +1,48 @@
+Setup steps
+
+- Create a database: CREATE DATABASE database_name;
+- Run migrations: php artisan migrate
+- Run seeders: php artisan db:seed
+
+- Configure a virtual host:
+  <VirtualHost *:80>
+      ServerAdmin webmaster@localhost
+      ServerName billing-app.local
+      DocumentRoot /path/to/project/public
+
+      ErrorLog ${APACHE_LOG_DIR}/billing-app-error.log
+      CustomLog ${APACHE_LOG_DIR}/billing-app-access.log combined
+  </VirtualHost>
+
+- Add a local hosts entry:
+  127.0.0.1 billing-app.local
+
+- Reload Apache.
+
+- Grant write access to the storage folder and public upload folders:
+  storage
+  public/CategoryImages
+  public/ManufacturerImages
+  public/OrganizationImages
+  public/ProductImages
+  public/ImportFiles
+
+- Create the public storage link:
+  php artisan storage:link
+
+- If unexpected errors occur:
+  php artisan cache:clear
+  php artisan config:cache
+
+- Watch frontend assets:
+  npm run watch
+
+- Import data by opening a module, selecting Actions > Import, browsing to Import_files, and selecting the matching CSV:
+  CategoryListImport.csv
+  ContactListImport.csv
+  ItemListImport.csv
+  ManufacturerListImport.csv
+  VendorListImport.csv
+
+- To add settings, add a migration, update the relevant seeder, and run:
+  php artisan db:seed
