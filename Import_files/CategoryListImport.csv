@@ -1,0 +1,6 @@
+name,description,image_path,active,parent
+Travel,Travel Category for all the travel related stuff,1702977176bag-1.jpeg,1,
+Travel Bags,Travel Bags of all shapes and sizes,1702977584Gray trolly bag.jpg,1,Travel
+Food,Food Related Stuff,1702977858recipe_main.jpg,1,
+Clothes,Clothes related products,1702978072zovi-tshirts.jpg,1,Makaan
+School,School related things,,1,

@@ -1,0 +1,46 @@
+{
+    "private": true,
+    "scripts": {
+        "dev": "npm run development",
+        "development": "mix",
+        "watch": "mix watch",
+        "watch-poll": "mix watch -- --watch-options-poll=1000",
+        "hot": "mix watch --hot",
+        "prod": "npm run production",
+        "production": "mix --production"
+    },
+    "devDependencies": {
+        "@types/axios": "^0.14.0",
+        "axios": "^0.21.4",
+        "laravel-mix": "^6.0.6",
+        "lodash": "^4.17.19",
+        "postcss": "^8.1.14",
+        "vform": "^2.1.2"
+    },
+    "dependencies": {
+        "@fortawesome/fontawesome-svg-core": "^6.1.1",
+        "@fortawesome/free-regular-svg-icons": "^6.1.1",
+        "@fortawesome/free-solid-svg-icons": "^6.1.1",
+        "@fortawesome/vue-fontawesome": "^3.0.0-5",
+        "@popperjs/core": "^2.11.5",
+        "ag-grid-community": "^28.0.0",
+        "apexcharts": "^3.35.5",
+        "base64-img": "^1.0.4",
+        "body-parser": "^1.20.2",
+        "bootstrap": "^5.1.3",
+        "chart.js": "^3.7.1",
+        "cors": "^2.8.5",
+        "jquery": "^3.6.0",
+        "v-calendar": "^3.0.0-alpha.8",
+        "vue": "^3.2.26",
+        "vue-chartjs": "^4.0.7",
+        "vue-html-to-paper": "^2.0.3",
+        "vue-loader": "^17.0.0",
+        "vue-multiselect": "^3.0.0-beta.3",
+        "vue-router": "^4.0.14",
+        "vue3-apexcharts": "^1.4.1",
+        "vue3-cookies": "^1.0.6",
+        "vue3-treeselect": "^0.1.10",
+        "vuex": "^4.0.2"
+    }
+}
