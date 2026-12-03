@@ -140,15 +140,3 @@ Settings that require a new database value should be added through a migration a
 ```bash
 php artisan db:seed
 ```
-
-## Testing
-
-Run the automated test suite:
-
-```bash
-php artisan test
-```
-
-## License
-
-Application dependencies retain their respective licenses.
